@@ -1,0 +1,21 @@
+{
+  "name": "test-pnpm-prepare",
+  "version": "1.0.0",
+  "description": "Minimal test case for pnpm prepare script bug with git dependencies",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "prepare": "tsc",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["test", "pnpm", "prepare"],
+  "author": "myers",
+  "license": "MIT"
+}
